@@ -1,0 +1,435 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|c:\\users\\lenovo\\source\\repos\\reparacionpiezasapp\\reparacionpiezasapp\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|solutionrelative:reparacionpiezasapp\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA0F661E-0CAB-47B4-8375-8B81B800DD0F}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\reparacionpiezasapp\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA0F661E-0CAB-47B4-8375-8B81B800DD0F}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|solutionrelative:reparacionpiezasapp\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|c:\\users\\lenovo\\source\\repos\\reparacionpiezasapp\\reparacionpiezasapp\\forms\\adminestadoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|solutionrelative:reparacionpiezasapp\\forms\\adminestadoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA0F661E-0CAB-47B4-8375-8B81B800DD0F}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\reparacionpiezasapp\\forms\\adminestadoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA0F661E-0CAB-47B4-8375-8B81B800DD0F}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|solutionrelative:reparacionpiezasapp\\forms\\adminestadoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA0F661E-0CAB-47B4-8375-8B81B800DD0F}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\reparacionpiezasapp\\forms\\adminmenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA0F661E-0CAB-47B4-8375-8B81B800DD0F}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|solutionrelative:reparacionpiezasapp\\forms\\adminmenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA0F661E-0CAB-47B4-8375-8B81B800DD0F}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\reparacionpiezasapp\\forms\\adminordenesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA0F661E-0CAB-47B4-8375-8B81B800DD0F}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|solutionrelative:reparacionpiezasapp\\forms\\adminordenesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA0F661E-0CAB-47B4-8375-8B81B800DD0F}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\reparacionpiezasapp\\forms\\adminpresupuestoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA0F661E-0CAB-47B4-8375-8B81B800DD0F}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|solutionrelative:reparacionpiezasapp\\forms\\adminpresupuestoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA0F661E-0CAB-47B4-8375-8B81B800DD0F}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\reparacionpiezasapp\\forms\\crearordenform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA0F661E-0CAB-47B4-8375-8B81B800DD0F}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|solutionrelative:reparacionpiezasapp\\forms\\crearordenform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA0F661E-0CAB-47B4-8375-8B81B800DD0F}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\reparacionpiezasapp\\forms\\estadopiezaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA0F661E-0CAB-47B4-8375-8B81B800DD0F}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|solutionrelative:reparacionpiezasapp\\forms\\estadopiezaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA0F661E-0CAB-47B4-8375-8B81B800DD0F}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\reparacionpiezasapp\\forms\\historialform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA0F661E-0CAB-47B4-8375-8B81B800DD0F}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|solutionrelative:reparacionpiezasapp\\forms\\historialform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA0F661E-0CAB-47B4-8375-8B81B800DD0F}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\reparacionpiezasapp\\forms\\mispresupuestosform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA0F661E-0CAB-47B4-8375-8B81B800DD0F}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|solutionrelative:reparacionpiezasapp\\forms\\mispresupuestosform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA0F661E-0CAB-47B4-8375-8B81B800DD0F}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\reparacionpiezasapp\\forms\\registroform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA0F661E-0CAB-47B4-8375-8B81B800DD0F}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|solutionrelative:reparacionpiezasapp\\forms\\registroform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA0F661E-0CAB-47B4-8375-8B81B800DD0F}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\reparacionpiezasapp\\forms\\solicitarqrform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA0F661E-0CAB-47B4-8375-8B81B800DD0F}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|solutionrelative:reparacionpiezasapp\\forms\\solicitarqrform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA0F661E-0CAB-47B4-8375-8B81B800DD0F}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\reparacionpiezasapp\\forms\\usuariomenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA0F661E-0CAB-47B4-8375-8B81B800DD0F}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|solutionrelative:reparacionpiezasapp\\forms\\usuariomenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|c:\\users\\lenovo\\source\\repos\\reparacionpiezasapp\\reparacionpiezasapp\\forms\\adminmenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|solutionrelative:reparacionpiezasapp\\forms\\adminmenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|c:\\users\\lenovo\\source\\repos\\reparacionpiezasapp\\reparacionpiezasapp\\forms\\adminordenesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|solutionrelative:reparacionpiezasapp\\forms\\adminordenesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|c:\\users\\lenovo\\source\\repos\\reparacionpiezasapp\\reparacionpiezasapp\\forms\\adminpresupuestoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|solutionrelative:reparacionpiezasapp\\forms\\adminpresupuestoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|c:\\users\\lenovo\\source\\repos\\reparacionpiezasapp\\reparacionpiezasapp\\forms\\crearordenform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|solutionrelative:reparacionpiezasapp\\forms\\crearordenform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|c:\\users\\lenovo\\source\\repos\\reparacionpiezasapp\\reparacionpiezasapp\\forms\\estadopiezaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|solutionrelative:reparacionpiezasapp\\forms\\estadopiezaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|c:\\users\\lenovo\\source\\repos\\reparacionpiezasapp\\reparacionpiezasapp\\forms\\historialform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|solutionrelative:reparacionpiezasapp\\forms\\historialform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|c:\\users\\lenovo\\source\\repos\\reparacionpiezasapp\\reparacionpiezasapp\\forms\\mispresupuestosform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|solutionrelative:reparacionpiezasapp\\forms\\mispresupuestosform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|c:\\users\\lenovo\\source\\repos\\reparacionpiezasapp\\reparacionpiezasapp\\forms\\registroform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|solutionrelative:reparacionpiezasapp\\forms\\registroform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|c:\\users\\lenovo\\source\\repos\\reparacionpiezasapp\\reparacionpiezasapp\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|solutionrelative:reparacionpiezasapp\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|c:\\users\\lenovo\\source\\repos\\reparacionpiezasapp\\reparacionpiezasapp\\forms\\solicitarqrform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|solutionrelative:reparacionpiezasapp\\forms\\solicitarqrform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|c:\\users\\lenovo\\source\\repos\\reparacionpiezasapp\\reparacionpiezasapp\\forms\\usuariomenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|solutionrelative:reparacionpiezasapp\\forms\\usuariomenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|c:\\users\\lenovo\\source\\repos\\reparacionpiezasapp\\reparacionpiezasapp\\forms\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33EEC7BB-9032-21C1-6359-970F6942D2D3}|ReparacionPiezasApp\\ReparacionPiezasApp.csproj|solutionrelative:reparacionpiezasapp\\forms\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "ReparacionPiezasApp\\Forms\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\LoginForm.cs [Design]",
+              "RelativeToolTip": "ReparacionPiezasApp\\Forms\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T03:25:48.901Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminEstadoForm.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\AdminEstadoForm.cs",
+              "RelativeDocumentMoniker": "ReparacionPiezasApp\\Forms\\AdminEstadoForm.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\AdminEstadoForm.cs",
+              "RelativeToolTip": "ReparacionPiezasApp\\Forms\\AdminEstadoForm.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T03:19:48.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminMenuForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\AdminMenuForm.cs",
+              "RelativeDocumentMoniker": "ReparacionPiezasApp\\Forms\\AdminMenuForm.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\AdminMenuForm.cs [Design]",
+              "RelativeToolTip": "ReparacionPiezasApp\\Forms\\AdminMenuForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T03:19:27.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AdminOrdenesForm.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\AdminOrdenesForm.cs",
+              "RelativeDocumentMoniker": "ReparacionPiezasApp\\Forms\\AdminOrdenesForm.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\AdminOrdenesForm.cs",
+              "RelativeToolTip": "ReparacionPiezasApp\\Forms\\AdminOrdenesForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T03:19:13.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "ReparacionPiezasApp\\Forms\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\LoginForm.cs [Design]",
+              "RelativeToolTip": "ReparacionPiezasApp\\Forms\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T03:13:15.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AdminMenuForm.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\AdminMenuForm.cs",
+              "RelativeDocumentMoniker": "ReparacionPiezasApp\\Forms\\AdminMenuForm.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\AdminMenuForm.cs",
+              "RelativeToolTip": "ReparacionPiezasApp\\Forms\\AdminMenuForm.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T03:19:29.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminEstadoForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\AdminEstadoForm.cs",
+              "RelativeDocumentMoniker": "ReparacionPiezasApp\\Forms\\AdminEstadoForm.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\AdminEstadoForm.cs [Design]",
+              "RelativeToolTip": "ReparacionPiezasApp\\Forms\\AdminEstadoForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T03:19:46.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminOrdenesForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\AdminOrdenesForm.cs",
+              "RelativeDocumentMoniker": "ReparacionPiezasApp\\Forms\\AdminOrdenesForm.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\AdminOrdenesForm.cs [Design]",
+              "RelativeToolTip": "ReparacionPiezasApp\\Forms\\AdminOrdenesForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T03:19:11.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AdminPresupuestoForm.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\AdminPresupuestoForm.cs",
+              "RelativeDocumentMoniker": "ReparacionPiezasApp\\Forms\\AdminPresupuestoForm.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\AdminPresupuestoForm.cs",
+              "RelativeToolTip": "ReparacionPiezasApp\\Forms\\AdminPresupuestoForm.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T03:19:00.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminPresupuestoForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\AdminPresupuestoForm.cs",
+              "RelativeDocumentMoniker": "ReparacionPiezasApp\\Forms\\AdminPresupuestoForm.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\AdminPresupuestoForm.cs [Design]",
+              "RelativeToolTip": "ReparacionPiezasApp\\Forms\\AdminPresupuestoForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T03:18:58.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CrearOrdenForm.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\CrearOrdenForm.cs",
+              "RelativeDocumentMoniker": "ReparacionPiezasApp\\Forms\\CrearOrdenForm.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\CrearOrdenForm.cs",
+              "RelativeToolTip": "ReparacionPiezasApp\\Forms\\CrearOrdenForm.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAnwBYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T03:18:48.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CrearOrdenForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\CrearOrdenForm.cs",
+              "RelativeDocumentMoniker": "ReparacionPiezasApp\\Forms\\CrearOrdenForm.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\CrearOrdenForm.cs [Design]",
+              "RelativeToolTip": "ReparacionPiezasApp\\Forms\\CrearOrdenForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T03:18:46.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EstadoPiezaForm.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\EstadoPiezaForm.cs",
+              "RelativeDocumentMoniker": "ReparacionPiezasApp\\Forms\\EstadoPiezaForm.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\EstadoPiezaForm.cs",
+              "RelativeToolTip": "ReparacionPiezasApp\\Forms\\EstadoPiezaForm.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T03:18:35.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EstadoPiezaForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\EstadoPiezaForm.cs",
+              "RelativeDocumentMoniker": "ReparacionPiezasApp\\Forms\\EstadoPiezaForm.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\EstadoPiezaForm.cs [Design]",
+              "RelativeToolTip": "ReparacionPiezasApp\\Forms\\EstadoPiezaForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T03:18:32.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "HistorialForm.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\HistorialForm.cs",
+              "RelativeDocumentMoniker": "ReparacionPiezasApp\\Forms\\HistorialForm.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\HistorialForm.cs",
+              "RelativeToolTip": "ReparacionPiezasApp\\Forms\\HistorialForm.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T03:18:19.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HistorialForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\HistorialForm.cs",
+              "RelativeDocumentMoniker": "ReparacionPiezasApp\\Forms\\HistorialForm.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\HistorialForm.cs [Design]",
+              "RelativeToolTip": "ReparacionPiezasApp\\Forms\\HistorialForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T03:18:17.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MisPresupuestosForm.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\MisPresupuestosForm.cs",
+              "RelativeDocumentMoniker": "ReparacionPiezasApp\\Forms\\MisPresupuestosForm.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\MisPresupuestosForm.cs",
+              "RelativeToolTip": "ReparacionPiezasApp\\Forms\\MisPresupuestosForm.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAWwBYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T03:17:59.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MisPresupuestosForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\MisPresupuestosForm.cs",
+              "RelativeDocumentMoniker": "ReparacionPiezasApp\\Forms\\MisPresupuestosForm.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\MisPresupuestosForm.cs [Design]",
+              "RelativeToolTip": "ReparacionPiezasApp\\Forms\\MisPresupuestosForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T03:17:57.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RegistroForm.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\RegistroForm.cs",
+              "RelativeDocumentMoniker": "ReparacionPiezasApp\\Forms\\RegistroForm.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\RegistroForm.cs",
+              "RelativeToolTip": "ReparacionPiezasApp\\Forms\\RegistroForm.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwBQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T03:17:48.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RegistroForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\RegistroForm.cs",
+              "RelativeDocumentMoniker": "ReparacionPiezasApp\\Forms\\RegistroForm.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\RegistroForm.cs [Design]",
+              "RelativeToolTip": "ReparacionPiezasApp\\Forms\\RegistroForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T03:17:45.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "ReparacionPiezasApp\\Forms\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\LoginForm.cs",
+              "RelativeToolTip": "ReparacionPiezasApp\\Forms\\LoginForm.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAArwFMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T03:13:52.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SolicitarQrForm.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\SolicitarQrForm.cs",
+              "RelativeDocumentMoniker": "ReparacionPiezasApp\\Forms\\SolicitarQrForm.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\SolicitarQrForm.cs",
+              "RelativeToolTip": "ReparacionPiezasApp\\Forms\\SolicitarQrForm.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T03:17:11.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SolicitarQrForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\SolicitarQrForm.cs",
+              "RelativeDocumentMoniker": "ReparacionPiezasApp\\Forms\\SolicitarQrForm.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\SolicitarQrForm.cs [Design]",
+              "RelativeToolTip": "ReparacionPiezasApp\\Forms\\SolicitarQrForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T03:17:09.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UsuarioMenuForm.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\UsuarioMenuForm.cs",
+              "RelativeDocumentMoniker": "ReparacionPiezasApp\\Forms\\UsuarioMenuForm.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\UsuarioMenuForm.cs",
+              "RelativeToolTip": "ReparacionPiezasApp\\Forms\\UsuarioMenuForm.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAEwBMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T03:16:57.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UsuarioMenuForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\UsuarioMenuForm.cs",
+              "RelativeDocumentMoniker": "ReparacionPiezasApp\\Forms\\UsuarioMenuForm.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\UsuarioMenuForm.cs [Design]",
+              "RelativeToolTip": "ReparacionPiezasApp\\Forms\\UsuarioMenuForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T03:16:54.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "ReparacionPiezasApp\\Forms\\LoginForm.Designer.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ReparacionPiezasApp\\ReparacionPiezasApp\\Forms\\LoginForm.Designer.cs",
+              "RelativeToolTip": "ReparacionPiezasApp\\Forms\\LoginForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T03:12:51.922Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
